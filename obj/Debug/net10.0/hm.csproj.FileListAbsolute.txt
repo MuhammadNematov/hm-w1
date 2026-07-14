@@ -1,0 +1,14 @@
+C:\Users\Lenovo\Desktop\hm\obj\Debug\net10.0\hm.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\hm\obj\Debug\net10.0\hm.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\hm\obj\Debug\net10.0\hm.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\hm\obj\Debug\net10.0\hm.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\hm\bin\Debug\net10.0\hm.exe
+C:\Users\Lenovo\Desktop\hm\bin\Debug\net10.0\hm.deps.json
+C:\Users\Lenovo\Desktop\hm\bin\Debug\net10.0\hm.runtimeconfig.json
+C:\Users\Lenovo\Desktop\hm\bin\Debug\net10.0\hm.dll
+C:\Users\Lenovo\Desktop\hm\bin\Debug\net10.0\hm.pdb
+C:\Users\Lenovo\Desktop\hm\obj\Debug\net10.0\hm.dll
+C:\Users\Lenovo\Desktop\hm\obj\Debug\net10.0\refint\hm.dll
+C:\Users\Lenovo\Desktop\hm\obj\Debug\net10.0\hm.pdb
+C:\Users\Lenovo\Desktop\hm\obj\Debug\net10.0\hm.genruntimeconfig.cache
+C:\Users\Lenovo\Desktop\hm\obj\Debug\net10.0\ref\hm.dll
